@@ -43,6 +43,23 @@
       しかし、寝る前にスマホを見てしまう癖がついてしまったためどんどん寝る時間が遅くなり、睡眠時間が削られ、翌日の授業で寝てしまうことが多かったのでこのプログラムを作ろうと思いました。<br>
   </div>
 
+  <h2>機能</h2>
+  <div style="max-width: 720px; margin: 0 auto 45px; padding: 0 20px; font-size: 15px; line-height: 2.2; text-align: left;"></div>
+    このプログラムでは自分の就寝時刻と目標の就寝時刻を入力することで、目標の就寝時刻よりも早く寝ることができた場合にポイントが加算されます。<br>
+    そして、ポイントが一定数貯まると町が出来上がり、自分だけのまちづくりができるというというゲーム要素もあります。<br>
+  </div>
+
+<h2>AIへの指示</h2>
+  <div style="max-width: 720px; margin: 0 auto 45px; padding: 0 20px; font-size: 15px; line-height: 2.2; text-align: left;"></div>
+    もともと具体的な案はなかったため「就寝時間を早くする」というテーマを基にして早く寝たくなるようなものを作ろうと思い、web上のchatgptに相談し、ゲーム形式にすることを決めました。<br>
+    そして、vscode上でpythonを使いゲーム形式のものを作りたいと指示を出しました。しかし、１度の指示だけでは出来上がる町が簡素なものだったため、何度か指示を出し、町の建物の種類やポイントの加算方法などを決めました。<br>
+  </div>
+
+<img src="images/スクリーンショット 2026-12-01 21.45.23.png"width=60%"
+   style="margin-top: 50px;"<br>
+    <div>実行したあとの画面</div>
+
+
 
  <h2>ソースコード</h2>
  <pre style="background:#FAFAF9;color:#3f3f46;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Courier New', monospace;font-size:13px;line-height:1.7;padding: 8px 12px;margin: 0;text-align: left;width: fit-content;max-width: 90%;margin: 0 auto;padding: 8px 12px;;border-radius:4px;overflow-x:auto;white-space:pre;tab-size:4;-moz-tab-size:4;"><code style="font-family:inherit;background:none;padding: 0;margin: 0;text-align: left;"><span style="display:inline-block;width:4em;margin-right:1em;padding-right:0.8em;text-align:right;color:#c4c4cb;border-right:1px solid #e4e4e7;user-select:none;-webkit-user-select:none;">1</span><span style="color:#0f766e;">import</span> json
